@@ -9,8 +9,7 @@ float PID::tick (float target, float value, float deltaTime) {
   float error = target - value;
   integral = constrain(integral + error * deltaTime, -integralClamp, integralClamp);
 
-  float derivative = (error - previousError) / deltaTime; // you really need to smoothe out the motor encoder reading
-  // For example if the noise is even 1 the result of this will be 100 before the coefficient is applied
+  float derivative = (error - previousError) / deltaTime;
   previousError = error;
   float output = p * error + i * integral + d * derivative;
   lastOutput = output;
