@@ -82,7 +82,7 @@ void loop() {
       lastBluetoothY = bluetoothY;
 
       leftSend = (bluetoothY*250 + bluetoothX*120);
-      rughtSend = (bluetoothY*250 - bluetoothX*120);
+      rightSend = (bluetoothY*250 - bluetoothX*120);
     }
 
     if (deltaTime*1000.0f > LOOP_DELAY*1.2) {
